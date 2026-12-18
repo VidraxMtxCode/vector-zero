@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#06090F"/>
+  <rect x="28" y="28" width="456" height="456" rx="92" stroke="#FACC15" stroke-opacity="0.35" stroke-width="6"/>
+  <!-- Holographic 3x3 grid lines -->
+  <g stroke="#FACC15" stroke-opacity="0.22" stroke-width="4">
+    <line x1="172" y1="88" x2="172" y2="424"/>
+    <line x1="340" y1="88" x2="340" y2="424"/>
+    <line x1="88" y1="172" x2="424" y2="172"/>
+    <line x1="88" y1="340" x2="424" y2="340"/>
+    <rect x="88" y="88" width="336" height="336" rx="28" stroke-opacity="0.55" stroke-width="6"/>
+  </g>
+  <!-- Glowing hack vector path -->
+  <path d="M130 382 L130 256 L256 256 L256 130 L382 130" stroke="#22D3EE" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" opacity="0.35"/>
+  <path d="M130 382 L130 256 L256 256 L256 130 L382 130" stroke="#22D3EE" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Start Node -->
+  <circle cx="130" cy="382" r="24" fill="#06090F" stroke="#FACC15" stroke-width="8"/>
+  <circle cx="130" cy="382" r="8" fill="#FACC15"/>
+  <!-- Middle OPEN Node -->
+  <rect x="232" y="232" width="48" height="48" rx="10" fill="#06090F" stroke="#22D3EE" stroke-width="7"/>
+  <!-- EXE Target Node -->
+  <circle cx="382" cy="130" r="32" fill="#06090F" stroke="#10B981" stroke-width="9"/>
+  <circle cx="382" cy="130" r="12" fill="#10B981"/>
+</svg>

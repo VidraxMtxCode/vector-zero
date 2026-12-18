@@ -1,0 +1,6 @@
+{
+  "name": "VECTOR ZERO",
+  "description": "Minijuego de hackeo táctico sobre rejilla con estética holográfica neón. Un regalo interactivo para Toni.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
